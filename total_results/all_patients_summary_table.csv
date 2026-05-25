@@ -1,0 +1,8 @@
+Patient,MTD_TTP,IT_TTP,AT50_TTP,AT_FSC_TTP,AT_PSC_TTP,Best_N1_AT_FSC,Best_N2_AT_PSC,Best_T1_AT_PSC,Figure_Path
+Patient 85,682,708,751,758,777,0.72,0.8,26,total_results\Patient_85_optimal_5panel.png
+Patient 78,1252,1273,1454,1468,1491,0.8400000000000001,0.8400000000000001,15,total_results\Patient_78_optimal_5panel.png
+Patient 25,1076,1261,1844,2565,2967,0.99,0.99,19,total_results\Patient_25_optimal_5panel.png
+Patient 20,1501,1550,1861,1922,2012,0.8200000000000001,0.9000000000000001,22,total_results\Patient_20_optimal_5panel.png
+Patient 12,924,56,976,980,980,0.64,0.64,30,total_results\Patient_12_optimal_5panel.png
+Patient 99,1293,1315,1498,1512,1541,0.8300000000000001,0.8300000000000001,18,total_results\Patient_99_optimal_5panel.png
+Patient 101,1302,1343,1487,1489,1505,0.75,0.78,18,total_results\Patient_101_optimal_5panel.png

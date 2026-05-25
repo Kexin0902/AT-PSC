@@ -1,0 +1,4 @@
+Strategy,Optimal_NT_star,Optimal_TTP
+"AT-FSC(N_T*,30;30)",0.9865,2565.0
+"AT-PSC(N_T*,15;30)",0.98,2755.0
+AT50(N_T*),1.167,2113.0
